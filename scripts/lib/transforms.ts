@@ -25,6 +25,7 @@ const pathMap: Record<string, Path> = {
   "Rogue": "Hunt",
   "Shaman": "Harmony",
   "Warlock": "Nihility",
+  "Finality": "Finality"
 }
 
 // Base stats are a base plus 79 level-up increments, so binary float error lands in the low
