@@ -7,6 +7,11 @@ export interface CharacterPreferences {
 }
 
 export const CHARACTER_PREFERENCES: Partial<Record<Character, CharacterPreferences>> = {
+  "Finality MC": {
+    lightCones: ["Voyage Begins Where Roads End"],
+    relicSets: ["Devil Hunter Who Kisses Sin"],
+    planarSets: ["Subspace ASC Center"]
+  },
   "Firefly • Afterflare": {
     lightCones: ["Thus Does Life Shine"],
     relicSets: ["Loyal Dreamward Empressguard"],
