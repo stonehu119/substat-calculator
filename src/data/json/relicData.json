@@ -1,4 +1,20 @@
 {
+  "Devil Hunter Who Kisses Sin": {
+    "2pc": {
+      "flat": {
+        "Crit Rate": 8
+      }
+    },
+    "4pc": {}
+  },
+  "Loyal Dreamward Empressguard": {
+    "2pc": {
+      "percent": {
+        "SPD": 6
+      }
+    },
+    "4pc": {}
+  },
   "(None)": {
     "2pc": {},
     "4pc": {}
