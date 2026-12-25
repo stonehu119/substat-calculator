@@ -24,6 +24,7 @@ export const PATHS = [
   "Abundance",
   "Remembrance",
   "Elation",
+  "Finality"
 ] as const
 
 export type Path = typeof PATHS[number]
