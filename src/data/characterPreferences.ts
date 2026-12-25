@@ -7,6 +7,14 @@ export interface CharacterPreferences {
 }
 
 export const CHARACTER_PREFERENCES: Partial<Record<Character, CharacterPreferences>> = {
+  "Firefly • Afterflare": {
+    lightCones: ["Thus Does Life Shine"],
+    relicSets: ["Loyal Dreamward Empressguard"],
+    planarSets: ["Test Planar Ornament 1"]
+  },
+  "Hearthlorn": {
+    lightCones: ["Into the Next Storm"],
+  },
   "Astra Yao": {
     lightCones: ["Shine Bright Like Her"],
     relicSets: [],
