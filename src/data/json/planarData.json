@@ -1,15 +1,15 @@
 {
-  "Test Planar Ornament 2": {
-    "2pc": {
-      "percent": {
-        "ATK": 12
-      }
-    }
-  },
   "Test Planar Ornament 1": {
     "2pc": {
       "flat": {
         "Break Effect": 40
+      }
+    }
+  },
+  "Test Planar Ornament 2": {
+    "2pc": {
+      "percent": {
+        "ATK": 12
       }
     }
   },
