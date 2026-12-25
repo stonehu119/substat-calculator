@@ -15,13 +15,13 @@ export const createDefaultStats = (): Record<number, StatState> => {
 }
 
 export const createDefaultFormState = (): FormState => ({
-  character: "Aeon ★ Aha",
-  lightCone: "See You at the World's End!",
-  superimposition: "S5",
-  relicSet1: "Dreamlit Actor (2pc)",
-  relicSet2: "Dreamlit Actor (4pc)",
-  planarSet: "God's Moment of Joy",
-  relicBody: "Crit Rate",
+  character: "Firefly • Afterflare",
+  lightCone: "Thus Does Life Shine",
+  superimposition: "S1",
+  relicSet1: "Loyal Dreamward Empressguard (2pc)",
+  relicSet2: "Loyal Dreamward Empressguard (4pc)",
+  planarSet: "Test Planar Ornament 1",
+  relicBody: "Crit DMG",
   relicFeet: "SPD",
   relicOrb: "HP%",
   relicRope: "HP%",
