@@ -1,4 +1,159 @@
 {
+  "Voyage Begins Where Roads End": {
+    "path": "Finality",
+    "baseStats": {
+      "HP": 846.72,
+      "ATK": 635.04,
+      "DEF": 529.2
+    },
+    "pathStats": [
+      {
+        "flat": {
+          "Break Effect": 40
+        }
+      },
+      {
+        "flat": {
+          "Break Effect": 50
+        }
+      },
+      {
+        "flat": {
+          "Break Effect": 60
+        }
+      },
+      {
+        "flat": {
+          "Break Effect": 70
+        }
+      },
+      {
+        "flat": {
+          "Break Effect": 80
+        }
+      }
+    ]
+  },
+  "Into the Next Storm": {
+    "path": "Harmony",
+    "baseStats": {
+      "HP": 952.56,
+      "ATK": 635.04,
+      "DEF": 463.05
+    },
+    "pathStats": [
+      {
+        "flat": {
+          "Crit DMG": 30
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 35
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 40
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 45
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 50
+        }
+      }
+    ]
+  },
+  "Thus Does Life Shine": {
+    "path": "Finality",
+    "baseStats": {
+      "HP": 1164.24,
+      "ATK": 529.2,
+      "DEF": 463.05
+    },
+    "pathStats": [
+      {
+        "flat": {
+          "Crit DMG": 30
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 35
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 40
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 45
+        }
+      },
+      {
+        "flat": {
+          "Crit DMG": 50
+        }
+      }
+    ]
+  },
+  "Candy-Colored Scheme": {
+    "path": "Finality",
+    "baseStats": {
+      "HP": 952.56,
+      "ATK": 423.36,
+      "DEF": 396.9
+    },
+    "pathStats": [
+      {},
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "A Borrowed Rest for the Weary": {
+    "path": "Finality",
+    "baseStats": {
+      "HP": 1058.4,
+      "ATK": 476.28,
+      "DEF": 396.9
+    },
+    "pathStats": [
+      {
+        "flat": {
+          "Crit Rate": 12
+        }
+      },
+      {
+        "flat": {
+          "Crit Rate": 14
+        }
+      },
+      {
+        "flat": {
+          "Crit Rate": 16
+        }
+      },
+      {
+        "flat": {
+          "Crit Rate": 18
+        }
+      },
+      {
+        "flat": {
+          "Crit Rate": 20
+        }
+      }
+    ]
+  },
   "Shine Bright Like Her": {
     "path": "Harmony",
     "baseStats": {

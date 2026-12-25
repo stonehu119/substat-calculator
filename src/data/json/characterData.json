@@ -1,4 +1,38 @@
 {
+  "Hearthlorn": {
+    "path": "Harmony",
+    "stats": {
+      "base": {
+        "HP": 1164.24,
+        "ATK": 620.928,
+        "DEF": 485.1,
+        "SPD": 102
+      },
+      "percent": {
+        "ATK": 28,
+        "HP": 18
+      },
+      "flat": {
+        "SPD": 5
+      }
+    }
+  },
+  "Firefly • Afterflare": {
+    "path": "Finality",
+    "stats": {
+      "base": {
+        "HP": 1009.008,
+        "ATK": 523.908,
+        "DEF": 630.63,
+        "SPD": 105
+      },
+      "flat": {
+        "Crit Rate": 18.7,
+        "Break Effect": 24,
+        "SPD": 5
+      }
+    }
+  },
   "Astra Yao": {
     "path": "Harmony",
     "stats": {
